@@ -15,7 +15,7 @@ dependencies = [
     "pyperclip>=1.11.0",
     "pillow>=13.0.0",
     "pystray>=0.19.5",
-    "packaging>=26.3",
+    "packaging>=26.4",
     "requests>=2.34.2",
     "olefile>=0.47",
     "pywin32>=312; sys_platform == 'win32'",
